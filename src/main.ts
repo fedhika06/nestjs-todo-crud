@@ -14,8 +14,13 @@ async function bootstrap() {
     }),
   );
 
-  // Enable CORS (dipakai saat integrasi dengan frontend di Modul 10)
-  app.enableCors();
+  // Enable CORS -- mengizinkan frontend React (Vite) di Modul 10 mengakses API ini
+  app.enableCors({
+    origin: ['http://localhost:5173', 'http://localhost:5174'],
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+  });
 
   await app.listen(process.env.PORT ?? 3000);
   console.log(

@@ -1,6 +1,6 @@
 # Todo API — Tugas 9 (Pemrograman Web ST084)
 
-REST API CRUD Todo dibangun dengan **NestJS + MySQL (XAMPP) + TypeORM**, Modul Praktikum 9.
+REST API CRUD Todo dibangun dengan **NestJS + MySQL (XAMPP) + TypeORM**, sesuai spesifikasi Modul Praktikum 9.
 
 ## Stack
 - NestJS 11
@@ -35,6 +35,7 @@ src/
 | priority | enum | `low` \| `medium` \| `high`, default `low` |
 | dueDate | date, nullable | Format `YYYY-MM-DD` |
 | createdAt / updatedAt | Date | Otomatis dikelola TypeORM |
+
 
 ## Endpoint
 
